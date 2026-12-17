@@ -729,16 +729,25 @@ var Decor = (function(){
   var envEl = document.getElementById("envelope"),
       music = document.getElementById("bgMusic"),
       musicBtn = document.getElementById("musicBtn"),
-      musicOk = false;
-  music.addEventListener("canplaythrough", function(){ musicOk = true; });
+      musicFailed = false;
+  // Start playback straight from the tap (phones only allow audio inside a user gesture),
+  // even if the file is still downloading: play() then starts as soon as it is ready.
+  function playMusic(){
+    if(musicFailed) return;
+    try{
+      music.volume = .55;
+      var pr = music.play();
+      if(pr && pr.catch) pr.catch(function(){});
+    }catch(e){}
+  }
+  music.addEventListener("playing", function(){ musicBtn.classList.add("playing"); });
+  music.addEventListener("pause", function(){ musicBtn.classList.remove("playing"); });
+  music.addEventListener("error", function(){ musicFailed = true; musicBtn.style.display = "none"; });
 
   document.getElementById("openBtn").addEventListener("click", function(){
     envEl.classList.add("open");
-    if(musicOk){
-      music.volume = .55;
-      music.play().then(function(){ musicBtn.style.display = "flex"; musicBtn.classList.add("playing"); })
-                  .catch(function(){ musicBtn.style.display = "flex"; });
-    }
+    playMusic();
+    if(!musicFailed) musicBtn.style.display = "flex";
     setTimeout(function(){
       envEl.classList.add("gone");
       document.body.classList.remove("sealed");
@@ -748,8 +757,8 @@ var Decor = (function(){
   });
 
   musicBtn.addEventListener("click", function(){
-    if(music.paused){ music.play(); musicBtn.classList.add("playing"); }
-    else{ music.pause(); musicBtn.classList.remove("playing"); }
+    if(music.paused) playMusic();
+    else music.pause();
   });
 
   // Envelope shows on EVERY visit, even when the browser restores the page from its back/forward cache
