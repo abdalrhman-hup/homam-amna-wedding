@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>دعوة زفاف | همام و آمنة</title>
+<meta name="description" content="يتشرف آل محمد فضل الله وآل ابراهيم احمد بدعوتكم لحضور حفل زفاف همام و آمنة — الخميس ٣١ ديسمبر ٢٠٢٦، من ٧ حتى ١١ مساءً | قاعة الماسة، الحديقة الدولية، مدينة نصر">
+<meta property="og:type" content="website">
+<meta property="og:title" content="دعوة زفاف همام و آمنة">
+<meta property="og:description" content="الخميس ٣١ ديسمبر ٢٠٢٦، ٧–١١ مساءً — قاعة الماسة، الحديقة الدولية، مدينة نصر">
+<meta name="theme-color" content="#74182a">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@400;700;800&family=Aref+Ruqaa:wght@700&family=Gulzar&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --cream:#fbf4ec;
+    --paper:#fffaf4;
+    --blush:#e8b7ae;
+    --blush-l:#f5ddd5;
+    --rose:#cf8f89;
+    --gold:#c09440;
+    --gold-l:#e9cd85;
+    --gold-d:#9c6f22;
+    --burg:#74182a;
+    --green:#3a5a36;
+    --ink:#4b2d2b;
+    --muted:#8a6f68;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:radial-gradient(ellipse at 50% 0%,#fffaf4 0,#f8eee5 55%,#f1e1d5 100%) fixed,var(--cream);
+    color:var(--ink);font-family:'Almarai',sans-serif;line-height:1.8;overflow-x:hidden;
+  }
+  body.sealed{overflow:hidden}
+  .script{font-family:'Gulzar','Amiri',serif;font-weight:400;line-height:1.75}
+  .naskh{font-family:'Amiri',serif}
+  .gold-text{
+    background:linear-gradient(180deg,#f0d48a 0%,#c3923a 38%,#fbe7a9 58%,#a8741f 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 2px 1px rgba(120,80,20,.22));
+  }
+
+  #ambient{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;z-index:0;pointer-events:none}
+  main{position:relative;z-index:1}
+  .wrap{max-width:620px;margin:0 auto;padding:0 18px}
+
+  .fx{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+  .fx.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .fx{opacity:1!important;transform:none!important;transition:none}
+    *{animation:none!important}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;min-height:100vh;min-height:100svh;padding:34px 16px 70px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .hero-bg{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+  .hero-fg{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:3}
+  .arch-box{position:relative;z-index:2;width:min(100%,520px);padding:86px 24px 40px;text-align:center}
+  .arch-svg{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+  .arch-box > *:not(.arch-svg){position:relative}
+  .verse{font-size:1.12rem;color:var(--green);font-weight:700}
+  .title{font-size:clamp(3.4rem,15vw,4.8rem);margin-top:-6px}
+  .flourish{display:block;width:230px;height:26px;margin:-10px auto 14px}
+  .guest-hero{display:none;margin-bottom:12px;color:var(--burg);font-weight:800;font-size:1rem}
+  .guest-hero.show{display:block}
+  .fams{display:flex;justify-content:center;align-items:center;gap:16px;font-weight:700;font-size:clamp(.98rem,4.2vw,1.18rem);color:var(--ink)}
+  .fams i{display:block;width:1.5px;height:38px;flex:none;background:linear-gradient(#0000,var(--gold),#0000)}
+  .invite{color:var(--green);font-weight:700;font-size:clamp(.98rem,4.2vw,1.15rem);margin-top:8px}
+  .names{position:relative;margin:10px 0 2px;padding:4px 44px}
+  .laurels{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+  .name{font-family:'Amiri',serif;font-weight:700;font-size:clamp(2.5rem,11.5vw,3.7rem);line-height:1.3;color:var(--burg);text-shadow:0 2px 0 rgba(255,255,255,.7)}
+  .rings{display:flex;align-items:center;justify-content:center;gap:12px;margin:-2px 0}
+  .rings b{display:block;width:70px;height:1.5px}
+  .rings b:first-child{background:linear-gradient(90deg,#0000,var(--gold))}
+  .rings b:last-child{background:linear-gradient(270deg,#0000,var(--gold))}
+  .rings svg{width:58px;height:40px}
+  .will{font-family:'Amiri',serif;font-weight:700;color:var(--green);font-size:1.12rem}
+
+  .datebox{display:inline-flex;flex-direction:column;align-items:center;margin-top:14px}
+  .month{font-weight:800;color:var(--burg);font-size:1.1rem;letter-spacing:.04em}
+  .daterow{display:flex;align-items:center;gap:12px}
+  .side{font-weight:700;font-size:.98rem;padding:6px 4px;min-width:64px;border-top:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);color:var(--ink)}
+  .day{font-family:'Amiri',serif;font-weight:700;font-size:3.9rem;line-height:1;color:var(--burg)}
+  .hijri{color:var(--green);font-weight:700;font-size:.9rem;margin-top:4px}
+  .time{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:6px 16px;border:1.5px solid var(--gold);border-radius:50rem;background:#fffaf2;color:var(--burg);font-weight:800;font-size:.98rem;white-space:nowrap}
+  .time svg{width:1.15em;height:1.15em;flex:none}
+  .scroll-hint{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);z-index:4;color:var(--gold);animation:bob 2.2s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,9px)}}
+  .scroll-hint svg{width:28px;height:28px;fill:currentColor}
+
+  /* ---------- sections ---------- */
+  section.block{padding:56px 0 18px;text-align:center}
+  .sec-title{font-size:clamp(2.4rem,10vw,3rem)}
+
+  .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:480px;margin:0 auto}
+  .cd-box{
+    background:var(--paper);border:1.5px solid var(--gold);border-radius:44px 44px 12px 12px;
+    padding:20px 2px 12px;box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5px rgba(192,148,64,.45),0 10px 24px rgba(116,24,42,.08);
+  }
+  .cd-num{font-family:'Amiri',serif;font-weight:700;font-size:clamp(1.9rem,8.4vw,2.6rem);line-height:1.15;color:var(--burg);font-variant-numeric:tabular-nums}
+  .cd-label{font-size:.86rem;font-weight:700;color:var(--green)}
+  .cd-done{grid-column:1/-1;font-family:'Amiri',serif;font-weight:700;font-size:1.9rem;color:var(--burg)}
+
+  .detail-card{
+    position:relative;max-width:460px;margin:0 auto;padding:62px 22px 32px;
+    background:linear-gradient(180deg,#fffdf9,#fff8f1);border:1.5px solid var(--gold);border-radius:230px 230px 22px 22px;
+    box-shadow:inset 0 0 0 6px #fffaf4,inset 0 0 0 7.5px rgba(192,148,64,.5),0 18px 40px rgba(116,24,42,.1);
+  }
+  .pin{width:40px;height:40px;margin:0 auto 4px;display:block}
+  .hall{font-family:'Aref Ruqaa','Amiri',serif;font-weight:700;font-size:2.4rem;line-height:1.35;color:var(--burg)}
+  .addr{font-weight:700;font-size:1.02rem}
+  .addr2{color:var(--muted);font-size:.95rem}
+  .orn{display:block;width:180px;height:22px;margin:16px auto 8px}
+  .btns{display:grid;gap:12px;max-width:330px;margin:24px auto 0}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 18px;border-radius:50rem;
+    text-decoration:none;font-family:inherit;font-weight:800;font-size:1rem;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .btn svg{width:1.15em;height:1.15em;fill:currentColor}
+  .btn-main{background:linear-gradient(135deg,#8e2236,var(--burg));color:#fdf0dc;box-shadow:0 10px 22px rgba(116,24,42,.28),inset 0 0 0 1.5px rgba(233,205,133,.6)}
+  .btn-gold{background:#fffaf0;color:var(--gold-d);border:1.5px solid var(--gold)}
+  .btn-blush{background:var(--blush-l);color:var(--burg);border:1.5px solid var(--rose)}
+
+  .closing{
+    position:relative;overflow:hidden;border-radius:26px;padding:50px 24px 44px;
+    background:linear-gradient(160deg,#f8e3dc,#ecc3ba 60%,#e2aca3);border:1.5px solid var(--gold);
+    box-shadow:inset 0 0 0 6px rgba(255,250,244,.55),inset 0 0 0 7.5px rgba(192,148,64,.55),0 20px 44px rgba(116,24,42,.15);
+  }
+  .closing-bg{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+  .closing > *:not(.closing-bg){position:relative}
+  .closing-ar{font-family:'Amiri',serif;font-weight:700;font-size:clamp(1.35rem,5.6vw,1.7rem);line-height:1.9;color:var(--burg)}
+  .closing-sub{max-width:400px;margin:10px auto 0;color:var(--ink)}
+  .sig{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:16px;font-family:'Amiri',serif;font-weight:700;font-size:2.3rem;color:var(--burg)}
+  .sig svg{width:52px;height:36px}
+  .closing-pill{display:inline-block;margin-top:14px;padding:8px 24px;border-radius:50rem;background:rgba(255,250,244,.75);border:1px solid var(--gold);color:var(--burg);font-weight:700}
+  footer{padding:34px 20px 48px;text-align:center;color:var(--muted);font-size:.88rem}
+
+  /* ---------- envelope intro ---------- */
+  #envelope{
+    position:fixed;top:0;right:0;bottom:0;left:0;inset:0;z-index:9999;overflow:hidden;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;text-align:center;
+    background:radial-gradient(ellipse at 50% 40%,#fffaf4 0,#f8ece2 55%,#efdacd 100%);
+    transition:opacity .9s ease,visibility .9s ease;
+  }
+  #envelope.gone{opacity:0;visibility:hidden;pointer-events:none}
+  .env-bg{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+  #envelope > *:not(.env-bg){position:relative;z-index:1}
+  .env-title{font-size:clamp(2.6rem,12vw,3.3rem);margin-bottom:-14px}
+  .env-names{font-family:'Amiri',serif;font-weight:700;font-size:clamp(2.1rem,9.5vw,2.7rem);color:var(--burg);line-height:1.4}
+  .env-names span{color:var(--gold)}
+  .env-guest{display:none;padding:7px 22px;border-radius:50rem;background:var(--paper);border:1px solid var(--gold);color:var(--burg);font-weight:800}
+  .env-guest.show{display:inline-block}
+  .env-sub{color:var(--muted);font-weight:700}
+  .env{position:relative;width:min(320px,80vw);height:calc(min(320px,80vw) * .66);margin:14px 0 8px}
+  .env-back{position:absolute;top:0;left:0;right:0;bottom:0;z-index:0;border-radius:12px;background:linear-gradient(160deg,#e6b6ad,#d79e97);box-shadow:0 24px 44px rgba(116,24,42,.22)}
+  .env-paper{
+    position:absolute;top:7%;bottom:9%;left:7%;right:7%;z-index:2;border-radius:8px;background:var(--paper);
+    display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:12px;
+    box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px rgba(192,148,64,.6);
+    transition:transform .9s cubic-bezier(.3,.9,.3,1) .55s;
+  }
+  .env-paper small{color:var(--green);font-weight:700;font-size:.85rem}
+  .env-paper b{font-family:'Amiri',serif;font-weight:700;font-size:1.65rem;line-height:1.5;color:var(--burg)}
+  .env-front,.env-flap{position:absolute;left:0;right:0;top:0}
+  .env-front{
+    bottom:0;z-index:3;border-radius:12px;background:linear-gradient(170deg,#f6dfd7,#eac0b7 55%,#e0ada5);
+    -webkit-clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);
+  }
+  .env-flap{
+    height:56%;z-index:4;background:linear-gradient(180deg,#e4aea6,#f0cfc6);
+    -webkit-clip-path:polygon(0 0,100% 0,50% 100%);clip-path:polygon(0 0,100% 0,50% 100%);
+    transform-origin:top center;transition:transform .8s cubic-bezier(.6,0,.3,1),z-index 0s .4s;
+  }
+  .env-front svg,.env-flap svg{position:absolute;top:0;left:0;width:100%;height:100%}
+  .env-seal{
+    position:absolute;top:56%;left:50%;z-index:5;width:78px;height:78px;transform:translate(-50%,-50%);
+    -webkit-filter:drop-shadow(0 6px 8px rgba(80,10,20,.35));filter:drop-shadow(0 6px 8px rgba(80,10,20,.35));
+    transition:transform .45s ease,opacity .45s ease;
+  }
+  .env-seal svg{width:100%;height:100%}
+  #envelope.open .env-flap{transform:scaleY(-1);z-index:1}
+  #envelope.open .env-seal{transform:translate(-50%,-50%) scale(.3) rotate(30deg);opacity:0}
+  #envelope.open .env-paper{transform:translateY(-55%)}
+  #envelope.open .env-title,#envelope.open .env-names,#envelope.open .env-sub,#envelope.open #openBtn,#envelope.open .env-guest{opacity:0;transition:opacity .35s}
+  #openBtn{min-width:220px}
+
+  /* ---------- misc ---------- */
+  #petals{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;z-index:9998;pointer-events:none}
+  #soonBanner{position:fixed;top:0;left:0;right:0;z-index:50;display:none;text-align:center;padding:10px 16px;font-weight:800;color:#fbe7b5;background:linear-gradient(90deg,#8e2236,var(--burg));box-shadow:0 4px 16px rgba(116,24,42,.3)}
+  #soonBanner.show{display:block}
+  #toast{position:fixed;bottom:90px;left:50%;transform:translate(-50%,16px);z-index:70;background:var(--burg);color:#fdf0dc;padding:10px 24px;border-radius:50rem;font-weight:700;opacity:0;transition:opacity .3s,transform .3s;pointer-events:none;white-space:nowrap}
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  #musicBtn{position:fixed;bottom:20px;left:20px;z-index:40;width:50px;height:50px;border-radius:50%;border:1.5px solid var(--gold);background:var(--paper);color:var(--burg);display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 22px rgba(116,24,42,.18)}
+  #musicBtn svg{width:22px;height:22px;fill:currentColor}
+  #musicBtn.playing{animation:pulse 2.2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 10px 22px rgba(116,24,42,.18),0 0 0 0 rgba(192,148,64,.45)}50%{box-shadow:0 10px 22px rgba(116,24,42,.18),0 0 0 12px rgba(192,148,64,0)}}
+</style>
+</head>
+<body class="sealed">
+
+<!-- shared SVG symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g_gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8f6419"/><stop offset=".22" stop-color="#d8b25c"/><stop offset=".48" stop-color="#fbe8ae"/><stop offset=".7" stop-color="#c99a3e"/><stop offset="1" stop-color="#8a5c15"/>
+    </linearGradient>
+    <radialGradient id="g_wax" cx=".38" cy=".34" r=".72">
+      <stop offset="0" stop-color="#b23a4c"/><stop offset=".55" stop-color="#861b2e"/><stop offset="1" stop-color="#560c1a"/>
+    </radialGradient>
+    <symbol id="i_rings" viewBox="0 0 92 64">
+      <circle cx="34" cy="38" r="20" fill="none" stroke="url(#g_gold)" stroke-width="5"/>
+      <circle cx="58" cy="38" r="20" fill="none" stroke="url(#g_gold)" stroke-width="5"/>
+      <path d="M51 13 L58 5 L65 13 L58 21Z" fill="#fffdf7" stroke="#c09440" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i_clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="#c09440" stroke-width="2"/><path d="M12 6.5V12l3.6 2.2" fill="none" stroke="#74182a" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i_star" viewBox="-20 -20 40 40">
+      <rect x="-11" y="-11" width="22" height="22" fill="url(#g_gold)"/>
+      <rect x="-11" y="-11" width="22" height="22" fill="url(#g_gold)" transform="rotate(45)"/>
+      <circle r="6" fill="#fff8e6"/><circle r="3" fill="#b8862f"/>
+    </symbol>
+    <symbol id="i_flourish" viewBox="0 0 230 26">
+      <path d="M128 13 H218 M102 13 H12" stroke="url(#g_gold)" stroke-width="1.5"/>
+      <circle cx="170" cy="13" r="2.6" fill="#c09440"/><circle cx="60" cy="13" r="2.6" fill="#c09440"/>
+      <path d="M218 13 C224 5 230 6 230 6 C228 12 222 14 218 13Z M12 13 C6 5 0 6 0 6 C2 12 8 14 12 13Z" fill="url(#g_gold)"/>
+      <g transform="translate(115 13)"><rect x="-8" y="-8" width="16" height="16" fill="url(#g_gold)"/><rect x="-8" y="-8" width="16" height="16" fill="url(#g_gold)" transform="rotate(45)"/><circle r="4" fill="#fff8e6"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ================= ENVELOPE ================= -->
+<div id="envelope">
+  <svg class="env-bg" id="envBg" aria-hidden="true"></svg>
+  <div class="env-title script gold-text">دعوة زفاف</div>
+  <div class="env-names">همام <span>&amp;</span> آمنة</div>
+  <div id="guestBadge" class="env-guest"></div>
+  <div class="env">
+    <div class="env-back"></div>
+    <div class="env-paper"><small>بكل الحب ندعوكم</small><b>همام &amp; آمنة</b></div>
+    <div class="env-front"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,0 50,56 100,0" fill="none" stroke="#c09440" stroke-width="3" vector-effect="non-scaling-stroke"/><rect x="0" y="0" width="100" height="100" fill="none" stroke="#c09440" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>
+    <div class="env-flap"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,0 50,100 100,0" fill="none" stroke="#c09440" stroke-width="3" vector-effect="non-scaling-stroke"/></svg></div>
+    <div class="env-seal"><svg viewBox="0 0 100 100" aria-hidden="true"><path id="waxPath" fill="url(#g_wax)"/><circle cx="50" cy="50" r="33" fill="none" stroke="#d9b56c" stroke-opacity=".55" stroke-width="1.5"/><circle cx="50" cy="50" r="29" fill="none" stroke="#3e0712" stroke-opacity=".35" stroke-width="2"/><use href="#i_rings" x="27" y="30" width="46" height="34"/></svg></div>
+  </div>
+  <div class="env-sub">دعوة خاصة بانتظارك</div>
+  <button id="openBtn" class="btn btn-main">افتح الدعوة</button>
+</div>
+
+<canvas id="petals"></canvas>
+<canvas id="ambient"></canvas>
+<div id="soonBanner"></div>
+<div id="toast"></div>
+<audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+<button id="musicBtn" aria-label="تشغيل أو إيقاف الموسيقى">
+  <svg viewBox="0 0 16 16"><path d="M6 13c0 1.105-1.12 2-2.5 2S1 14.105 1 13s1.12-2 2.5-2 2.5.895 2.5 2"/><path fill-rule="evenodd" d="M6 13V3h1v10z"/><path d="M5 2.905a1 1 0 0 1 .9-.995l8-.8a1 1 0 0 1 1.1.995V3L5 4z"/></svg>
+</button>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <header class="hero" id="hero">
+    <svg class="hero-bg" id="heroBg" aria-hidden="true"></svg>
+    <div class="arch-box" id="archBox">
+      <svg class="arch-svg" id="archSvg" aria-hidden="true"></svg>
+      <div class="verse naskh fx">﴿ وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾</div>
+      <h1 class="title script gold-text fx">دعوة زفاف</h1>
+      <svg class="flourish fx" viewBox="0 0 230 26" aria-hidden="true"><use href="#i_flourish"/></svg>
+      <div id="guestHero" class="guest-hero fx"></div>
+      <div class="fams fx"><span>آل محمد فضل الله</span><i></i><span>آل ابراهيم احمد</span></div>
+      <div class="invite fx">يتشرفون بدعوتكم لحضور حفل زفاف</div>
+      <div class="names fx" id="names">
+        <svg class="laurels" id="laurels" aria-hidden="true"></svg>
+        <h2 class="name">همام محمود</h2>
+        <div class="rings"><b></b><svg viewBox="0 0 92 64" aria-hidden="true"><use href="#i_rings"/></svg><b></b></div>
+        <h2 class="name">آمنة ابراهيم</h2>
+      </div>
+      <div class="will fx">بإذن الله تعالى</div>
+      <div class="datebox fx">
+        <div class="month">ديسمبر</div>
+        <div class="daterow"><span class="side">الخميس</span><span class="day">٣١</span><span class="side">٢٠٢٦</span></div>
+        <div class="hijri" id="hijriHero">٢٢ رجب ١٤٤٨ هـ</div>
+        <div class="time"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i_clock"/></svg>من ٧:٠٠ حتى ١١:٠٠ مساءً</div>
+      </div>
+    </div>
+    <svg class="hero-fg" id="heroFg" aria-hidden="true"></svg>
+    <div class="scroll-hint" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M1.646 6.646a.5.5 0 0 1 .708 0L8 12.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/><path d="M1.646 2.646a.5.5 0 0 1 .708 0L8 8.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg></div>
+  </header>
+
+  <div class="wrap">
+    <!-- ================= COUNTDOWN ================= -->
+    <section class="block">
+      <h2 class="sec-title script gold-text fx">العد التنازلي</h2>
+      <svg class="flourish fx" viewBox="0 0 230 26" aria-hidden="true"><use href="#i_flourish"/></svg>
+      <div class="cd fx" id="countdown">
+        <div class="cd-box"><div class="cd-num" id="cd-days">--</div><div class="cd-label">يوم</div></div>
+        <div class="cd-box"><div class="cd-num" id="cd-hours">--</div><div class="cd-label">ساعة</div></div>
+        <div class="cd-box"><div class="cd-num" id="cd-mins">--</div><div class="cd-label">دقيقة</div></div>
+        <div class="cd-box"><div class="cd-num" id="cd-secs">--</div><div class="cd-label">ثانية</div></div>
+      </div>
+    </section>
+
+    <!-- ================= DETAILS ================= -->
+    <section class="block">
+      <h2 class="sec-title script gold-text fx">تفاصيل الحفل</h2>
+      <svg class="flourish fx" viewBox="0 0 230 26" aria-hidden="true"><use href="#i_flourish"/></svg>
+      <div class="detail-card fx">
+        <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path fill="url(#g_gold)" d="M12 2C8 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3-7-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z"/></svg>
+        <div class="hall">قاعة الماسة</div>
+        <div class="addr">الحديقة الدولية</div>
+        <div class="addr2">مدينة نصر — القاهرة</div>
+        <svg class="orn" viewBox="0 0 230 26" aria-hidden="true"><use href="#i_flourish"/></svg>
+        <div class="datebox" style="margin-top:0">
+          <div class="month">ديسمبر</div>
+          <div class="daterow"><span class="side">الخميس</span><span class="day">٣١</span><span class="side">٢٠٢٦</span></div>
+          <div class="hijri" id="hijriDetail">٢٢ رجب ١٤٤٨ هـ</div>
+          <div class="time"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i_clock"/></svg>من ٧:٠٠ حتى ١١:٠٠ مساءً</div>
+        </div>
+        <div class="btns">
+          <a class="btn btn-main" href="https://www.google.com/maps/place/%D8%A7%D9%84%D8%B5%D9%82%D8%B1+%D8%AC%D8%B1%D9%88%D8%A8+-+%D9%82%D8%A7%D8%B9%D8%A9+%D8%A7%D9%84%D9%85%D8%A7%D8%B3%D9%87+-+%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D9%87+%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D9%87,+Abbas+El-Akkad+St,+Al+Hadiqah+Ad+Dawleyah,+Nasr+City,+Cairo+Governorate+11371,+Egypt/data=!4m2!3m1!1s0x14583f3c702547f3:0x15009ceb6d2a0cb5!18m1!1e1" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/></svg>موقع القاعة على الخريطة
+          </a>
+          <a class="btn btn-gold" id="calBtn" href="#">
+            <svg viewBox="0 0 16 16"><path d="M4 .5a.5.5 0 0 0-1 0V1H2a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2h-1V.5a.5.5 0 0 0-1 0V1H4zM1 14V4h14v10a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1m7-6.507c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132"/></svg>أضف إلى التقويم
+          </a>
+          <a class="btn btn-blush" id="shareBtn" href="#">
+            <svg viewBox="0 0 16 16"><path d="M13.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.5 2.5 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5m-8.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m11 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3"/></svg>مشاركة الدعوة
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CLOSING ================= -->
+    <section class="block" style="padding-bottom:10px">
+      <div class="closing fx" id="closing">
+        <svg class="closing-bg" id="closingBg" aria-hidden="true"></svg>
+        <div class="closing-ar">بارك الله لهما وبارك عليهما<br>وجمع بينهما في خير</div>
+        <p class="closing-sub">حضوركم يزيد فرحتنا فرحاً، ودعواتكم لهما بالتوفيق والسعادة أغلى هدية.</p>
+        <div class="sig"><span>همام</span><svg viewBox="0 0 92 64" aria-hidden="true"><use href="#i_rings"/></svg><span>آمنة</span></div>
+        <div class="closing-pill">بحضوركم تكتمل فرحتنا</div>
+      </div>
+    </section>
+  </div>
+  <footer>دعوة زفاف همام و آمنة — ٣١ ديسمبر ٢٠٢٦</footer>
+</main>
+
+<script>
+// Procedural decor: blush silk drapes, gold lines, baby's-breath sprays, gold leaves, laurels, sparkles.
+var Decor = (function(){
+  var NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, parent){
+    var e = document.createElementNS(NS, tag);
+    for(var k in attrs) e.setAttribute(k, attrs[k]);
+    if(parent) parent.appendChild(e);
+    return e;
+  }
+  var seed = 11;
+  function setSeed(s){ seed = s; }
+  function R(){ seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+  function rr(a, b){ return a + R() * (b - a); }
+
+  function defs(svg, id){
+    var d = el("defs", {}, svg);
+    var p = id || "";
+    function lg(name, stops, x1, y1, x2, y2){
+      var g = el("linearGradient", {id: p + name, x1: x1 || 0, y1: y1 || 0, x2: x2 === undefined ? 1 : x2, y2: y2 || 0}, d);
+      stops.forEach(function(s){ el("stop", {offset: s[0], "stop-color": s[1], "stop-opacity": s[2] === undefined ? 1 : s[2]}, g); });
+    }
+    lg("gold", [[0,"#8f6419"],[.22,"#d8b25c"],[.48,"#fbe8ae"],[.7,"#c99a3e"],[1,"#8a5c15"]], 0, 0, 1, 1);
+    lg("goldV", [[0,"#e7c46f"],[.5,"#b98a33"],[1,"#e9cd85"]], 0, 0, 0, 1);
+    lg("leaf", [[0,"#a8741f"],[.35,"#e2bd67"],[.6,"#fff0bd"],[1,"#b8862f"]], 0, 0, 1, .3);
+    lg("silkA", [[0,"#f6dcd3"],[.45,"#e6b3aa"],[1,"#cf9590"]], 0, 0, 1, 1);
+    lg("silkB", [[0,"#d79a94"],[.5,"#eec3ba"],[1,"#f8e3db"]], 1, 0, 0, 1);
+    lg("silkC", [[0,"#fbeee8",.9],[1,"#e9bdb4",.6]], 0, 0, 1, 1);
+    var rg = el("radialGradient", {id: p + "petal", cx: .5, cy: .7, r: .8}, d);
+    el("stop", {offset: 0, "stop-color": "#ffffff"}, rg);
+    el("stop", {offset: .75, "stop-color": "#fffaf1"}, rg);
+    el("stop", {offset: 1, "stop-color": "#efe3d3"}, rg);
+    var f = el("filter", {id: p + "soft", x: "-20%", y: "-20%", width: "140%", height: "140%"}, d);
+    el("feGaussianBlur", {stdDeviation: 4}, f);
+    var f2 = el("filter", {id: p + "blur", x: "-50%", y: "-50%", width: "200%", height: "200%"}, d);
+    el("feGaussianBlur", {stdDeviation: 6}, f2);
+    var sh = el("filter", {id: p + "shadow", x: "-20%", y: "-20%", width: "140%", height: "140%"}, d);
+    el("feDropShadow", {dx: 0, dy: 2, stdDeviation: 2.2, "flood-color": "#8a4a44", "flood-opacity": .28}, sh);
+    return p;
+  }
+
+  // Silk drapes anchored to the top-right corner of a W x H box (mirror=true -> bottom-left)
+  function silk(svg, W, H, p, mirror, scale){
+    var s = scale || 1;
+    var g = el("g", {}, svg);
+    if(mirror) g.setAttribute("transform", "rotate(180 " + W/2 + " " + H/2 + ")");
+    var X = function(x){ return W - (1080 - x) * s; };
+    var Y = function(y){ return y * s; };
+    el("path", {d: "M" + X(520) + " 0 C" + X(720) + " " + Y(140) + " " + X(860) + " " + Y(330) + " " + X(1080) + " " + Y(610) + " L" + X(1080) + " 0Z", fill: "url(#" + p + "silkA)", opacity: .55, filter: "url(#" + p + "soft)"}, g);
+    el("path", {d: "M" + X(640) + " 0 C" + X(780) + " " + Y(170) + " " + X(900) + " " + Y(300) + " " + X(1080) + " " + Y(470) + " L" + X(1080) + " 0Z", fill: "url(#" + p + "silkB)", opacity: .9}, g);
+    el("path", {d: "M" + X(780) + " 0 C" + X(850) + " " + Y(110) + " " + X(960) + " " + Y(210) + " " + X(1080) + " " + Y(260) + " L" + X(1080) + " 0Z", fill: "url(#" + p + "silkA)", opacity: .95}, g);
+    el("path", {d: "M" + X(700) + " 0 C" + X(820) + " " + Y(150) + " " + X(930) + " " + Y(270) + " " + X(1080) + " " + Y(360), stroke: "#fff", "stroke-opacity": .55, "stroke-width": 6 * s, fill: "none", filter: "url(#" + p + "soft)"}, g);
+    el("path", {d: "M" + X(590) + " 0 C" + X(770) + " " + Y(150) + " " + X(900) + " " + Y(330) + " " + X(1080) + " " + Y(560), stroke: "url(#" + p + "gold)", "stroke-width": 2.2, fill: "none"}, g);
+    el("path", {d: "M" + X(760) + " 0 C" + X(840) + " " + Y(120) + " " + X(950) + " " + Y(230) + " " + X(1080) + " " + Y(290), stroke: "url(#" + p + "gold)", "stroke-width": 1.4, fill: "none", opacity: .9}, g);
+    return g;
+  }
+
+  function leaf(g, x, y, ang, L, W, p){
+    var gg = el("g", {transform: "translate(" + x + " " + y + ") rotate(" + ang + ")"}, g);
+    el("path", {d: "M0 0 C" + L*.25 + " " + (-W) + " " + L*.7 + " " + (-W*.95) + " " + L + " 0 C" + L*.7 + " " + W*.55 + " " + L*.25 + " " + W*.75 + " 0 0Z", fill: "url(#" + p + "leaf)"}, gg);
+    el("path", {d: "M" + L*.04 + " 0 Q" + L*.5 + " " + (-W*.18) + " " + L*.94 + " 0", stroke: "#fff4cc", "stroke-width": 1, "stroke-opacity": .8, fill: "none"}, gg);
+  }
+
+  function flower(g, x, y, r, rot, p){
+    var f = el("g", {transform: "translate(" + x + " " + y + ") rotate(" + rot + ")"}, g);
+    for(var i = 0; i < 5; i++){
+      el("ellipse", {cx: 0, cy: -r*.5, rx: r*.42, ry: r*.56, fill: "url(#" + p + "petal)", stroke: "#eadbc6", "stroke-width": .5, transform: "rotate(" + (i*72) + ")"}, f);
+    }
+    el("circle", {r: r*.27, fill: "#e8b94d"}, f);
+    el("circle", {r: r*.12, fill: "#b9802a"}, f);
+  }
+
+  function branch(stems, blooms, x, y, ang, len, depth, o){
+    var a = ang * Math.PI / 180, bend = rr(-.4, .4);
+    var x2 = x + Math.cos(a) * len, y2 = y + Math.sin(a) * len;
+    var cx = x + Math.cos(a + bend) * len * .55, cy = y + Math.sin(a + bend) * len * .55;
+    el("path", {d: "M" + x.toFixed(1) + " " + y.toFixed(1) + " Q" + cx.toFixed(1) + " " + cy.toFixed(1) + " " + x2.toFixed(1) + " " + y2.toFixed(1), stroke: "#b98d3c", "stroke-opacity": .85, "stroke-width": (.6 + depth * .55).toFixed(2), fill: "none", "stroke-linecap": "round"}, stems);
+    if(depth === 0){
+      if(R() < .18) el("circle", {cx: x2, cy: y2, r: rr(2.5, 4), fill: "#fbf3e4", stroke: "#e2d2b8", "stroke-width": .6}, blooms);
+      else flower(blooms, x2, y2, rr(o.rmin, o.rmax), rr(0, 72), o.p);
+      return;
+    }
+    var n = depth > 1 ? 3 : Math.round(rr(2, 4));
+    for(var i = 0; i < n; i++) branch(stems, blooms, x2, y2, ang + rr(-48, 48), len * rr(.5, .78), depth - 1, o);
+    if(o.leaves && R() < .35) leaf(stems, x2, y2, ang + rr(-80, 80), rr(26, 52), rr(7, 12), o.p);
+  }
+
+  // A cluster of gypsophila sprays rooted at (x,y), fanning around angle `ang`
+  function cluster(svg, x, y, ang, spread, len, sprays, p, opt){
+    opt = opt || {};
+    var g = el("g", {filter: "url(#" + p + "shadow)"}, svg);
+    var big = el("g", {}, g), stems = el("g", {}, g), blooms = el("g", {}, g);
+    var leaves = opt.bigLeaves === undefined ? 7 : opt.bigLeaves;
+    for(var j = 0; j < leaves; j++){
+      leaf(big, x + rr(-20, 20), y + rr(-20, 20), ang + rr(-spread*1.1, spread*1.1), rr(len*.35, len*.75), rr(14, 26), p);
+    }
+    for(var i = 0; i < sprays; i++){
+      branch(stems, blooms, x + rr(-15, 15), y + rr(-15, 15), ang + rr(-spread, spread), len * rr(.45, .7), opt.depth || 3,
+             {rmin: opt.rmin || 7, rmax: opt.rmax || 13, p: p, leaves: true});
+    }
+    return g;
+  }
+
+  // Gold laurel branch: base (x0,y0), bulging to `side` (-1 = left, 1 = right), height h
+  function laurel(svg, x0, y0, side, h, p){
+    var g = el("g", {}, svg);
+    var P0 = [x0, y0], P1 = [x0 + side * h * .28, y0 - h * .5], P2 = [x0 + side * h * .05, y0 - h];
+    el("path", {d: "M" + P0 + " Q" + P1 + " " + P2, stroke: "url(#" + p + "gold)", "stroke-width": 2, fill: "none"}, g);
+    for(var t = .08; t < .97; t += .085){
+      var u = 1 - t;
+      var x = u*u*P0[0] + 2*u*t*P1[0] + t*t*P2[0], y = u*u*P0[1] + 2*u*t*P1[1] + t*t*P2[1];
+      var dx = 2*u*(P1[0]-P0[0]) + 2*t*(P2[0]-P1[0]), dy = 2*u*(P1[1]-P0[1]) + 2*t*(P2[1]-P1[1]);
+      var tan = Math.atan2(dy, dx) * 180 / Math.PI, L = h * (.2 - t * .09);
+      leaf(g, x, y, tan + 38, L, L * .26, p);
+      leaf(g, x, y, tan - 38, L, L * .26, p);
+    }
+    leaf(g, P2[0], P2[1], -90 + side * 8, h * .1, h * .028, p);
+    return g;
+  }
+
+  function sparkles(svg, W, H, n, avoid){
+    var g = el("g", {}, svg);
+    for(var i = 0; i < n; i++){
+      var x = rr(0, W), y = rr(0, H);
+      if(avoid && avoid(x, y)) continue;
+      if(R() < .55){
+        el("circle", {cx: x, cy: y, r: rr(2, 7), fill: "#fff", opacity: rr(.35, .8)}, g);
+      }else{
+        var s = rr(4, 10);
+        el("path", {d: "M" + x + " " + (y - s) + " Q" + x + " " + y + " " + (x + s) + " " + y + " Q" + x + " " + y + " " + x + " " + (y + s) + " Q" + x + " " + y + " " + (x - s) + " " + y + " Q" + x + " " + y + " " + x + " " + (y - s) + "Z", fill: "#e2bf6a", opacity: rr(.5, .95)}, g);
+      }
+    }
+    return g;
+  }
+
+  return {el: el, defs: defs, silk: silk, leaf: leaf, flower: flower, cluster: cluster, laurel: laurel, sparkles: sparkles, setSeed: setSeed, rr: rr};
+})();
+
+</script>
+<script>
+  // Wedding: Thu 31 Dec 2026, 7:00–11:00 PM Cairo time (UTC+2 in winter)
+  var WEDDING = new Date("2026-12-31T19:00:00+02:00");
+  var WEDDING_END = new Date("2026-12-31T23:00:00+02:00");
+  var REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // ---------- Decorative layers (drawn to each element's real size) ----------
+  function sizeSvg(svg){
+    var r = svg.getBoundingClientRect(), W = Math.round(r.width), H = Math.round(r.height);
+    while(svg.firstChild) svg.removeChild(svg.firstChild);
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    return [W, H];
+  }
+  function drawEnvelopeBg(){
+    var svg = document.getElementById("envBg"), s = sizeSvg(svg), W = s[0], H = s[1], p = Decor.defs(svg, "e_");
+    var k = Math.min(W, 520) / 1080;
+    Decor.setSeed(8);
+    Decor.sparkles(svg, W, H, 40, function(x, y){ return Math.abs(x - W/2) < W*.32 && y > H*.15 && y < H*.85; });
+    Decor.silk(svg, W, H, p, false, k * 1.5);
+    Decor.silk(svg, W, H, p, true, k * 1.5);
+    Decor.cluster(svg, W + 6, -4, 122, 26, 300 * k, 8, p, {rmin: 4.5, rmax: 8});
+    Decor.cluster(svg, -6, H + 6, -42, 24, 300 * k, 8, p, {rmin: 4.5, rmax: 8});
+  }
+  function drawHero(){
+    var bg = document.getElementById("heroBg"), s = sizeSvg(bg), W = s[0], H = s[1], p = Decor.defs(bg, "h_");
+    var k = Math.min(W, 560) / 1080;
+    Decor.setSeed(5);
+    Decor.sparkles(bg, W, H, 50, function(x, y){ return Math.abs(x - W/2) < W*.36 && y > 80 && y < H - 60; });
+    Decor.silk(bg, W, H, p, false, k * 1.4);
+    Decor.silk(bg, W, H, p, true, k * 1.4);
+
+    var fg = document.getElementById("heroFg"); s = sizeSvg(fg); var p2 = Decor.defs(fg, "f_");
+    Decor.setSeed(21);
+    Decor.cluster(fg, W + 6, -6, 124, 24, 250 * k, 8, p2, {rmin: 4, rmax: 7.5});
+    Decor.setSeed(33);
+    Decor.cluster(fg, -8, H + 8, -38, 22, 250 * k, 8, p2, {rmin: 4, rmax: 7.5});
+    Decor.setSeed(52);
+    Decor.cluster(fg, -4, -4, 52, 16, 200 * k, 3, p2, {rmin: 3.5, rmax: 6, bigLeaves: 3, depth: 2});
+
+    // pointed arch around the hero content
+    var a = document.getElementById("archSvg"); s = sizeSvg(a); W = s[0]; H = s[1];
+    var sh = Math.min(W * .5, 230);
+    function arch(i){
+      var L = 1 + i, R = W - 1 - i, T = 8 + i * 1.4, S = sh + i * .3, B = H - 1 - i;
+      return "M" + L + " " + B + " L" + L + " " + S + " C" + L + " " + S*.48 + " " + (W*.36 + i*.2) + " " + (T + S*.2) + " " + W/2 + " " + T +
+             " C" + (W*.64 - i*.2) + " " + (T + S*.2) + " " + R + " " + S*.48 + " " + R + " " + S + " L" + R + " " + B + " Z";
+    }
+    Decor.el("path", {d: arch(0), fill: "#fffcf8", "fill-opacity": .6, stroke: "#c09440", "stroke-width": 2}, a);
+    Decor.el("path", {d: arch(9), fill: "none", stroke: "#c09440", "stroke-opacity": .7, "stroke-width": 1}, a);
+    Decor.el("use", {href: "#i_star", x: W/2 - 15, y: -8, width: 30, height: 30}, a);
+
+    // laurels beside the names
+    var l = document.getElementById("laurels"); s = sizeSvg(l); W = s[0]; H = s[1];
+    var p3 = Decor.defs(l, "l_");
+    Decor.laurel(l, 30, H - 6, -1, H * .92, p3);
+    Decor.laurel(l, W - 30, H - 6, 1, H * .92, p3);
+
+    // closing card corner flowers
+    var c = document.getElementById("closingBg"); s = sizeSvg(c); W = s[0]; H = s[1];
+    var p4 = Decor.defs(c, "c_");
+    Decor.setSeed(61);
+    Decor.cluster(c, W + 4, -4, 132, 18, 78, 5, p4, {rmin: 3.5, rmax: 6, bigLeaves: 3, depth: 2});
+    Decor.cluster(c, -4, H + 4, -30, 16, 60, 4, p4, {rmin: 3.5, rmax: 6, bigLeaves: 3, depth: 2});
+  }
+  // wax seal outline
+  (function(){
+    var d = "", n = 28;
+    for(var i = 0; i <= n; i++){
+      var t = i / n * Math.PI * 2, r = 46 + Math.sin(t * 7) * 1.8 + Math.sin(t * 13 + 1) * 1.2;
+      d += (i ? "L" : "M") + (50 + Math.cos(t) * r).toFixed(1) + " " + (50 + Math.sin(t) * r).toFixed(1);
+    }
+    document.getElementById("waxPath").setAttribute("d", d + "Z");
+  })();
+  var lastW = 0;
+  function drawAll(){ if(innerWidth === lastW) return; lastW = innerWidth; drawEnvelopeBg(); drawHero(); }
+  drawAll();
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ lastW = 0; drawAll(); });
+  var rT; addEventListener("resize", function(){ clearTimeout(rT); rT = setTimeout(drawAll, 200); });
+
+  // ---------- Optional guest name (?guest=...) ----------
+  (function(){
+    var g = new URLSearchParams(location.search).get("guest");
+    if(!g) return;
+    g = g.trim().slice(0, 40);
+    if(!g) return;
+    var badge = document.getElementById("guestBadge");
+    badge.textContent = "دعوة خاصة إلى: " + g;
+    badge.classList.add("show");
+    var hero = document.getElementById("guestHero");
+    hero.textContent = "الضيف الكريم / " + g + "، نتشرف بدعوتك";
+    hero.classList.add("show");
+  })();
+
+  // ---------- Hijri date ----------
+  (function(){
+    try{
+      var h = new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura", {day: "numeric", month: "long", year: "numeric"}).format(new Date(2026, 11, 31));
+      document.getElementById("hijriHero").textContent = h;
+      document.getElementById("hijriDetail").textContent = h;
+    }catch(e){}
+  })();
+
+  // ---------- Countdown ----------
+  function pad(n){ return String(n).padStart(2, "0"); }
+  function tick(){
+    var now = new Date(), diff = WEDDING - now;
+    if(diff <= 0){
+      var msg = now < WEDDING_END ? "الحفل الآن، أهلاً بكم" : "ألف مبروك للعروسين";
+      document.getElementById("countdown").innerHTML = '<div class="cd-done">' + msg + '</div>';
+      return;
+    }
+    var s = Math.floor(diff / 1000);
+    document.getElementById("cd-days").textContent  = Math.floor(s / 86400);
+    document.getElementById("cd-hours").textContent = pad(Math.floor(s % 86400 / 3600));
+    document.getElementById("cd-mins").textContent  = pad(Math.floor(s % 3600 / 60));
+    document.getElementById("cd-secs").textContent  = pad(s % 60);
+    setTimeout(tick, 1000);
+  }
+  tick();
+
+  // ---------- Scroll reveal ----------
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {threshold: .15});
+  document.querySelectorAll(".fx").forEach(function(el, i){ el.style.transitionDelay = (i % 6) * 0.1 + "s"; io.observe(el); });
+
+  // ---------- Ambient: drifting petals + gold glints ----------
+  function drawPetal(ctx, w, h, col){
+    ctx.beginPath();
+    ctx.moveTo(0, -h/2);
+    ctx.bezierCurveTo(w*.7, -h*.35, w*.6, h*.35, 0, h/2);
+    ctx.bezierCurveTo(-w*.6, h*.35, -w*.7, -h*.35, 0, -h/2);
+    ctx.fillStyle = col; ctx.fill();
+  }
+  (function(){
+    if(REDUCED) return;
+    var c = document.getElementById("ambient"), ctx = c.getContext("2d"), P = [];
+    var cols = ["#f4d4cc", "#fffaf3", "#ecc0b8", "#f8e6df"];
+    function size(){ c.width = innerWidth; c.height = innerHeight; }
+    size(); addEventListener("resize", size);
+    for(var i = 0; i < 16; i++) P.push({x: Math.random()*innerWidth, y: Math.random()*innerHeight, s: Math.random()*6 + 6, vy: Math.random()*.35 + .2, sw: Math.random()*6.28, rot: Math.random()*6.28, vr: (Math.random() - .5)*.02, c: cols[i % cols.length], gold: false});
+    for(var j = 0; j < 22; j++) P.push({x: Math.random()*innerWidth, y: Math.random()*innerHeight, s: Math.random()*2 + 1, tw: Math.random()*6.28, gold: true});
+    (function draw(){
+      ctx.clearRect(0, 0, c.width, c.height);
+      P.forEach(function(p){
+        if(p.gold){
+          p.tw += .03; ctx.globalAlpha = .25 + .45 * Math.abs(Math.sin(p.tw));
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.s, 0, 6.283); ctx.fillStyle = "#d9b25c"; ctx.fill();
+          return;
+        }
+        p.y += p.vy; p.sw += .012; p.x += Math.sin(p.sw) * .35; p.rot += p.vr;
+        if(p.y > c.height + 20){ p.y = -20; p.x = Math.random() * c.width; }
+        ctx.globalAlpha = .75;
+        ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); drawPetal(ctx, p.s, p.s*1.5, p.c); ctx.restore();
+      });
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(draw);
+    })();
+  })();
+
+  // ---------- Petal shower when the invitation opens ----------
+  function petalShower(){
+    if(REDUCED) return;
+    var c = document.getElementById("petals"), ctx = c.getContext("2d");
+    c.width = innerWidth; c.height = innerHeight;
+    var cols = ["#f3d1c8", "#e8b7ae", "#fffaf3", "#e2bf6a", "#d9a09a"], P = [];
+    for(var i = 0; i < 120; i++){
+      P.push({x: Math.random()*c.width, y: -Math.random()*c.height*.8 - 20, s: Math.random()*8 + 7, vy: Math.random()*2 + 2,
+              sw: Math.random()*6.28, rot: Math.random()*6.28, vr: (Math.random() - .5)*.12, c: cols[Math.floor(Math.random()*cols.length)]});
+    }
+    var start = performance.now();
+    (function frame(t){
+      var el = (t - start) / 1000;
+      ctx.clearRect(0, 0, c.width, c.height);
+      P.forEach(function(p){
+        p.y += p.vy; p.sw += .04; p.x += Math.sin(p.sw) * 1.2; p.rot += p.vr;
+        ctx.save(); ctx.globalAlpha = Math.max(0, Math.min(1, 4.6 - el)); ctx.translate(p.x, p.y); ctx.rotate(p.rot);
+        drawPetal(ctx, p.s, p.s*1.5, p.c); ctx.restore();
+      });
+      if(el < 4.7) requestAnimationFrame(frame); else ctx.clearRect(0, 0, c.width, c.height);
+    })(start);
+  }
+
+  // ---------- "Soon" banner (last 7 days) ----------
+  function showSoonBanner(){
+    var days = Math.ceil((WEDDING - new Date()) / 86400000), b = document.getElementById("soonBanner");
+    if(days <= 0) return;
+    if(days === 1) b.textContent = "غداً يوم الفرح";
+    else if(days <= 7) b.textContent = "باقي " + days + " أيام على يوم الفرح";
+    else return;
+    b.classList.add("show");
+  }
+
+  // ---------- Auto-scroll (1s after opening if the guest has not scrolled) ----------
+  var autoScroll = {raf: null, active: false};
+  function stopAutoScroll(){ autoScroll.active = false; if(autoScroll.raf){ cancelAnimationFrame(autoScroll.raf); autoScroll.raf = null; } }
+  function startAutoScrollTimer(){
+    var userScrolled = false;
+    var mark = function(){ userScrolled = true; stopAutoScroll(); };
+    ["wheel", "touchstart", "keydown", "pointerdown"].forEach(function(ev){ window.addEventListener(ev, mark, {passive: true}); });
+    setTimeout(function(){
+      if(userScrolled) return;
+      autoScroll.active = true;
+      (function step(){
+        if(!autoScroll.active) return;
+        var max = document.documentElement.scrollHeight - innerHeight;
+        if(window.scrollY >= max - 2){ stopAutoScroll(); return; }
+        window.scrollBy(0, 3);
+        autoScroll.raf = requestAnimationFrame(step);
+      })();
+    }, 1000);
+  }
+
+  // ---------- Share ----------
+  document.getElementById("shareBtn").addEventListener("click", function(e){
+    e.preventDefault();
+    var data = {title: "دعوة زفاف همام و آمنة", text: "بكل الحب ندعوكم لمشاركتنا فرحة زفاف همام و آمنة", url: location.href.split("?")[0]};
+    if(navigator.share){ navigator.share(data).catch(function(){}); }
+    else if(navigator.clipboard){
+      navigator.clipboard.writeText(data.url).then(function(){
+        var t = document.getElementById("toast"); t.textContent = "تم نسخ رابط الدعوة ✓"; t.classList.add("show");
+        setTimeout(function(){ t.classList.remove("show"); }, 2200);
+      });
+    }
+  });
+
+  // ---------- Add to calendar (.ics, all-day) ----------
+  document.getElementById("calBtn").addEventListener("click", function(e){
+    e.preventDefault();
+    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Wedding//AR", "BEGIN:VEVENT",
+      "UID:homam-amna-wedding@invite", "DTSTAMP:20261217T000000Z",
+      "DTSTART:20261231T170000Z", "DTEND:20261231T210000Z",
+      "SUMMARY:حفل زفاف همام و آمنة", "LOCATION:قاعة الماسة - الحديقة الدولية، مدينة نصر",
+      "DESCRIPTION:نتشرف بحضوركم حفل الزفاف", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([ics], {type: "text/calendar;charset=utf-8"}));
+    a.download = "wedding-invitation.ics";
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+
+  // ---------- Envelope + music ----------
+  var envEl = document.getElementById("envelope"),
+      music = document.getElementById("bgMusic"),
+      musicBtn = document.getElementById("musicBtn"),
+      musicOk = false;
+  music.addEventListener("canplaythrough", function(){ musicOk = true; });
+
+  document.getElementById("openBtn").addEventListener("click", function(){
+    envEl.classList.add("open");
+    if(musicOk){
+      music.volume = .55;
+      music.play().then(function(){ musicBtn.style.display = "flex"; musicBtn.classList.add("playing"); })
+                  .catch(function(){ musicBtn.style.display = "flex"; });
+    }
+    setTimeout(function(){
+      envEl.classList.add("gone");
+      document.body.classList.remove("sealed");
+      lastW = 0; drawAll();
+      petalShower(); showSoonBanner(); startAutoScrollTimer();
+    }, 1700);
+  });
+
+  musicBtn.addEventListener("click", function(){
+    if(music.paused){ music.play(); musicBtn.classList.add("playing"); }
+    else{ music.pause(); musicBtn.classList.remove("playing"); }
+  });
+
+  // Envelope shows on EVERY visit, even when the browser restores the page from its back/forward cache
+  window.addEventListener("pageshow", function(ev){
+    if(ev.persisted || envEl.classList.contains("gone")){
+      envEl.classList.remove("open", "gone");
+      document.body.classList.add("sealed");
+      stopAutoScroll();
+      if(!music.paused) music.pause();
+      musicBtn.style.display = "none"; musicBtn.classList.remove("playing");
+      document.getElementById("soonBanner").classList.remove("show");
+      window.scrollTo(0, 0);
+    }
+  });
+</script>
+</body>
+</html>
